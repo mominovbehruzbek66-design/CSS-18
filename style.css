@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    width: 1440px;
+    margin: 0 auto;
+    position: relative;
+}
+.some{
+    width: 1108px;
+    margin: 0 auto; 
+}
+.header{
+    position: relative;
+    height: 800px;
+}
+.header__nav{
+    display: flex;
+    gap: 35px;
+    margin-top: 48px;
+}
+ul{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    margin-right: 537px;
+}
+li{
+    font-size: 15px;
+    font-weight: 700;
+    color: #9E9AA8;
+}
+button{
+    width: 105px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+    background-color: #2BD0D0;
+    border: solid #2BD0D0;
+    border-radius: 28px;
+}
+.header__content{
+    display: flex;
+}
+.header__content--text{
+    margin-top: 139px;
+    width: 563px;
+}
+h1{
+    font-size: 80px;
+    font-weight: 700;
+    margin-bottom: 115px;
+    letter-spacing: -2px;
+    line-height: 90px;   
+
+}
+.header__content button{
+    width: 197px;
+    height: 56px;
+    font-size: 20px;
+    position: relative;
+    left: 0;
+}
+.header__content--img{
+    margin-top: 78px;
+    margin-left: 102px;
+    position: absolute;
+    right: 0;
+}
+.section{
+    height: 270px;
+    background-color: #543030;
+}
+.section__top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1110px;
+    height: 168px;
+    position: absolute;
+    background: url(Path\ 2\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    right: 168px;
+    top: -92px;
+    gap: 24px;
+}
+p{
+    color: #34313d89;
+    font-size: 20px;
+    font-weight: 500;
+    padding-left: 32px;
+    align-content: center;
+    width: 769px;
+    height: 64px;
+    background-color: white;
+    border-radius: 10px;
+    letter-spacing: 0.15px;
+}
+.section__top button{
+    width: 188px;
+    height: 64px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -1px;
+    margin-top: -40px;
+    text-align: center;
+    padding-top: 81px;
+}
+.section__btn{
+    width: 197px;
+    height: 60.48px;
+    font-size: 20px;
+    position: relative;
+    left: 621px;
+    top: 10px;
+}
+.footer{
+    height: 150.2px;
+    background-color: #232127;
+    display: flex;
+    align-items: center; 
+    padding-left: 165px;
+}
+.footer ul li{
+    color: white;
+    font-size: 16px;
+    line-height: -0.25px;
+}
+.footer__img{
+    width: 168px;
+    height: 20px;
+    margin-left: 40px;
+}
